@@ -19,10 +19,4 @@ public class Rain : MonoBehaviour
 
         
     }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 }
