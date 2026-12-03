@@ -584,6 +584,7 @@ GameObject:
   - component: {fileID: 399892328}
   - component: {fileID: 399892327}
   - component: {fileID: 399892330}
+  - component: {fileID: 399892331}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -680,6 +681,19 @@ MonoBehaviour:
   target: {fileID: 558344935}
   offset: {x: 0, y: 5, z: -8}
   lookAtOffset: {x: 0, y: 2, z: 0}
+--- !u!114 &399892331
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 399892326}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a082a564d41f4f5d95ba5791833300c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EDMAfterimage
+  trailSeconds: 0.35
 --- !u!1 &478677629
 GameObject:
   m_ObjectHideFlags: 0
